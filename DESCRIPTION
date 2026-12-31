@@ -1,0 +1,19 @@
+Package: KnoxStatsData
+Type: Package
+Title: Data for Knox College STAT Classes
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Ole", "Forsberg",
+      email = "ojforsberg@knox.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: This set of data files are used in various statistics
+    courses at Knox College. 
+License: CC BY-SA 4.0
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 3.5)
